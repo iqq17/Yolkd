@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Yolkd egg cooker">
+  <defs>
+    <radialGradient id="bg-gold" cx="50%" cy="40%" r="75%">
+      <stop offset="0%" stop-color="#faf6ea"/>
+      <stop offset="100%" stop-color="#efe6cd"/>
+    </radialGradient>
+    <linearGradient id="body-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7c878"/>
+      <stop offset="55%" stop-color="#c9a84c"/>
+      <stop offset="100%" stop-color="#a4842f"/>
+    </linearGradient>
+    <linearGradient id="dome-gold" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.30"/>
+    </linearGradient>
+    <radialGradient id="dial-gold" cx="38%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#f0dca0"/>
+      <stop offset="100%" stop-color="#b08d3a"/>
+    </radialGradient>
+    <radialGradient id="egg-gold" cx="38%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#fffdf7"/>
+      <stop offset="100%" stop-color="#ece2cf"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg-gold)"/>
+
+  <!-- soft floor shadow -->
+  <ellipse cx="400" cy="612" rx="232" ry="40" fill="#000000" opacity="0.10"/>
+
+  <!-- steam -->
+  <g stroke="#1c1c1c" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.35">
+    <path d="M352 196 C 332 168, 372 150, 352 120"/>
+    <path d="M400 188 C 380 156, 420 138, 400 104"/>
+    <path d="M448 196 C 428 168, 468 150, 448 120"/>
+  </g>
+
+  <!-- glass dome -->
+  <path d="M236 360 C 236 232, 564 232, 564 360 Z" fill="url(#dome-gold)" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/>
+  <path d="M286 348 C 300 280, 360 258, 392 256" stroke="#ffffff" stroke-opacity="0.6" stroke-width="7" fill="none" stroke-linecap="round"/>
+
+  <!-- eggs inside -->
+  <g>
+    <ellipse cx="338" cy="356" rx="34" ry="44" fill="url(#egg-gold)"/>
+    <ellipse cx="400" cy="350" rx="36" ry="47" fill="url(#egg-gold)"/>
+    <ellipse cx="462" cy="356" rx="34" ry="44" fill="url(#egg-gold)"/>
+  </g>
+
+  <!-- base body -->
+  <path d="M214 356 H586 a26 26 0 0 1 26 26 v150 a86 86 0 0 1 -86 86 H274 a86 86 0 0 1 -86 -86 V382 a26 26 0 0 1 26 -26 Z" fill="url(#body-gold)"/>
+  <!-- rim highlight -->
+  <rect x="214" y="356" width="372" height="10" rx="5" fill="#ffffff" opacity="0.18"/>
+  <!-- chrome band -->
+  <rect x="214" y="388" width="372" height="14" fill="#1c1c1c" opacity="0.85"/>
+
+  <!-- dial -->
+  <circle cx="400" cy="500" r="56" fill="url(#dial-gold)" stroke="#1c1c1c" stroke-width="3"/>
+  <circle cx="400" cy="500" r="56" fill="none" stroke="#000000" stroke-opacity="0.12" stroke-width="2"/>
+  <rect x="396" y="456" width="8" height="22" rx="4" fill="#1c1c1c"/>
+  <circle cx="400" cy="500" r="6" fill="#1c1c1c"/>
+
+  <!-- brand etch -->
+  <text x="400" y="588" text-anchor="middle" font-family="DM Sans, Arial, sans-serif" font-size="20" letter-spacing="5" fill="#1c1c1c" opacity="0.9">YOLKD</text>
+</svg>
