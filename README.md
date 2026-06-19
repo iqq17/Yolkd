@@ -1,6 +1,6 @@
-# OVO — Premium Egg Cooker Storefront
+# Yolkd — Premium Egg Cooker Storefront
 
-A complete, single-product ecommerce storefront for the **OVO One** precision egg
+A complete, single-product ecommerce storefront for the **Yolkd One** precision egg
 cooker. Built with Next.js 16 (App Router), TypeScript, and Tailwind CSS v4.
 
 Premium minimalist kitchen aesthetic — warm white (`#FAFAF7`), deep charcoal

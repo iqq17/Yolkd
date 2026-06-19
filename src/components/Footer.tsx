@@ -14,7 +14,7 @@ const COLUMNS = [
   {
     title: "Shop",
     links: [
-      { label: "OVO One", href: "#product" },
+      { label: "Yolkd Cooker", href: "#product" },
       { label: "How It Works", href: "#how" },
       { label: "Features", href: "#features" },
       { label: "Reviews", href: "#reviews" },
@@ -26,7 +26,7 @@ const COLUMNS = [
       { label: "FAQ", href: "#faq" },
       { label: "Shipping", href: "#" },
       { label: "Track Order", href: "#" },
-      { label: "Contact", href: "mailto:hello@ovo.kitchen" },
+      { label: "Contact", href: "mailto:hello@yolkd.com" },
     ],
   },
   {
@@ -107,7 +107,7 @@ export default function Footer() {
           </div>
         </div>
         <p className="mt-6 text-center text-xs text-cream/40">
-          © {new Date().getFullYear()} OVO Kitchen. All rights reserved.
+          © {new Date().getFullYear()} Yolkd Kitchen. All rights reserved.
         </p>
       </div>
     </footer>

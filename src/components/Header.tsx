@@ -34,7 +34,7 @@ export default function Header() {
       }`}
     >
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 sm:px-8">
-        <a href="#top" className="text-charcoal" aria-label="OVO home">
+        <a href="#top" className="text-charcoal" aria-label="Yolkd home">
           <Logo />
         </a>
 

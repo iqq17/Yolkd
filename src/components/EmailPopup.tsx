@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { X, Check } from "lucide-react";
 
-const DISMISS_KEY = "ovo-popup-dismissed";
+const DISMISS_KEY = "yolkd-popup-dismissed";
 
 export default function EmailPopup() {
   const [visible, setVisible] = useState(false);
@@ -76,7 +76,7 @@ export default function EmailPopup() {
           <div className="text-center">
             <p className="text-7xl font-700 text-gold">10%</p>
             <p className="mt-1 text-sm uppercase tracking-[0.3em] text-cream/70">
-              Off your first OVO
+              Off your first Yolkd
             </p>
           </div>
         </div>
@@ -103,7 +103,7 @@ export default function EmailPopup() {
                 Better eggs, on the house
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-charcoal/60">
-                Join the OVO list for 10% off your first order, recipes, and
+                Join the Yolkd list for 10% off your first order, recipes, and
                 early access to new finishes.
               </p>
               <form onSubmit={submit} className="mt-6">

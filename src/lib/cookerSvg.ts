@@ -12,7 +12,7 @@ type Palette = {
 };
 
 export function cookerSvg(p: Palette): string {
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="OVO One egg cooker">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Yolkd egg cooker">
   <defs>
     <radialGradient id="bg-${p.id}" cx="50%" cy="40%" r="75%">
       <stop offset="0%" stop-color="${p.bg0}"/>
@@ -75,7 +75,7 @@ export function cookerSvg(p: Palette): string {
   <circle cx="400" cy="500" r="6" fill="${p.accent}"/>
 
   <!-- brand etch -->
-  <text x="400" y="588" text-anchor="middle" font-family="DM Sans, Arial, sans-serif" font-size="22" letter-spacing="8" fill="${p.accent}" opacity="0.9">OVO</text>
+  <text x="400" y="588" text-anchor="middle" font-family="DM Sans, Arial, sans-serif" font-size="20" letter-spacing="5" fill="${p.accent}" opacity="0.9">YOLKD</text>
 </svg>`;
 }
 

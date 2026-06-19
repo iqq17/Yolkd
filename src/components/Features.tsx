@@ -16,13 +16,13 @@ export default function Features() {
               Designed to disappear into your routine
             </h2>
             <p className="mt-4 max-w-md text-charcoal/65">
-              Every detail of the OVO One earns its place on the counter — quiet,
+              Every detail of the Yolkd Cooker earns its place on the counter — quiet,
               clean, and built to last.
             </p>
             <div className="relative mt-8 hidden aspect-square w-full max-w-md overflow-hidden rounded-3xl bg-white shadow-card lg:block">
               <Image
                 src="/product/angle-detail.svg"
-                alt="Close-up of the OVO One single dial"
+                alt="Close-up of the Yolkd Cooker single dial"
                 fill
                 sizes="45vw"
                 className="object-cover"

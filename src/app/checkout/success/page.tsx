@@ -22,7 +22,7 @@ export default async function SuccessPage({
       <p className="mt-4 max-w-md text-charcoal/65">
         {isDemo
           ? "This is a demo confirmation — no payment was processed. Add a Stripe secret key to enable live checkout."
-          : "Your OVO One is on its way. A confirmation email with tracking is headed to your inbox."}
+          : "Your Yolkd Cooker is on its way. A confirmation email with tracking is headed to your inbox."}
       </p>
       <Link
         href="/"

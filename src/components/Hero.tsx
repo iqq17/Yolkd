@@ -16,10 +16,6 @@ export default function Hero() {
         aria-hidden
         className="pointer-events-none absolute -right-40 top-10 h-[520px] w-[520px] rounded-full bg-gold/15 blur-3xl"
       />
-      <div
-        aria-hidden
-        className="pointer-events-none absolute -left-40 bottom-0 h-[420px] w-[420px] rounded-full bg-gold/10 blur-3xl"
-      />
 
       <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 pb-16 sm:px-8 lg:grid-cols-2 lg:gap-8 lg:pb-24">
         <div className="relative z-10 max-w-xl">
@@ -32,7 +28,7 @@ export default function Hero() {
             <span className="text-gold">Every Time.</span>
           </h1>
           <p className="animate-fade-up delay-200 mt-6 max-w-md text-lg leading-relaxed text-charcoal/65">
-            Meet the OVO One — the precision cooker that reads the water, not the
+            Meet the Yolkd Cooker — the precision cooker that reads the water, not the
             clock. Soft, jammy, or hard, your eggs land exactly right. No timers,
             no guesswork.
           </p>
@@ -73,7 +69,7 @@ export default function Hero() {
           <div className="animate-float relative mx-auto aspect-square w-full max-w-lg">
             <Image
               src={PRODUCT.gallery[0]}
-              alt="OVO One precision egg cooker"
+              alt="Yolkd Cooker precision egg cooker"
               fill
               priority
               sizes="(max-width: 1024px) 90vw, 45vw"
@@ -91,8 +87,6 @@ export default function Hero() {
           <span>30-Day Returns</span>
           <span className="text-gold">·</span>
           <span>2-Year Warranty</span>
-          <span className="text-gold">·</span>
-          <span>Loved by 2,400+ Kitchens</span>
         </div>
       </div>
     </section>

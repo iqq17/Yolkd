@@ -98,7 +98,7 @@ export default function SocialProof() {
         {/* UGC row */}
         <Reveal className="mt-12">
           <p className="mb-4 text-sm font-600 text-charcoal/55">
-            #OVOmornings — from the community
+            #Yolkdmornings — from the community
           </p>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
             {UGC.map((src, i) => (

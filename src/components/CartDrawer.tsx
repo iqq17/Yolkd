@@ -127,7 +127,7 @@ export default function CartDrawer() {
                     <div className="flex flex-1 flex-col">
                       <div className="flex justify-between gap-2">
                         <div>
-                          <p className="font-600 leading-tight">OVO One</p>
+                          <p className="font-600 leading-tight">Yolkd Cooker</p>
                           <p className="text-sm text-charcoal/55">
                             {item.variantName}
                           </p>

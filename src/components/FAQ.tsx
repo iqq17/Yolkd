@@ -59,10 +59,10 @@ export default function FAQ() {
         <p className="mt-10 text-center text-sm text-charcoal/55">
           Still curious? Email us at{" "}
           <a
-            href="mailto:hello@ovo.kitchen"
+            href="mailto:hello@yolkd.com"
             className="font-600 text-charcoal underline-offset-2 hover:underline"
           >
-            hello@ovo.kitchen
+            hello@yolkd.com
           </a>
         </p>
       </div>

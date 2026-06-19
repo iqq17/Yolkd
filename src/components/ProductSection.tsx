@@ -70,7 +70,7 @@ export default function ProductSection() {
             <Image
               key={gallery[activeImage]}
               src={gallery[activeImage]}
-              alt={`OVO One — ${variant.name}`}
+              alt={`Yolkd Cooker — ${variant.name}`}
               fill
               sizes="(max-width: 1024px) 90vw, 45vw"
               className="animate-fade-in object-contain"
@@ -127,9 +127,6 @@ export default function ProductSection() {
             <span className="text-3xl font-700">${PRODUCT.price}</span>
             <span className="pb-1 text-lg text-charcoal/40 line-through">
               ${PRODUCT.compareAt}
-            </span>
-            <span className="mb-1 rounded-full bg-gold/15 px-2.5 py-0.5 text-xs font-600 text-charcoal">
-              Limited launch price
             </span>
           </div>
 

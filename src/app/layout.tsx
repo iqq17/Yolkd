@@ -10,11 +10,11 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "OVO One — Perfect Eggs. Every Time.",
+  title: "Yolkd Cooker — Perfect Eggs. Every Time.",
   description:
-    "The OVO One precision egg cooker reads the water, not the clock — soft, jammy, or hard, every egg lands exactly right. Free shipping, 30-day returns.",
+    "The Yolkd Cooker precision egg cooker reads the water, not the clock — soft, jammy, or hard, every egg lands exactly right. Free shipping, 30-day returns.",
   openGraph: {
-    title: "OVO One — Perfect Eggs. Every Time.",
+    title: "Yolkd Cooker — Perfect Eggs. Every Time.",
     description:
       "Soft, jammy, or hard — every egg, exactly right. One dial. Six eggs. Zero guesswork.",
     type: "website",

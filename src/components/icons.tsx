@@ -24,7 +24,7 @@ export function Logo({ className = "" }: { className?: string }) {
         <ellipse cx="16" cy="17" rx="11" ry="13" fill="currentColor" />
         <circle cx="16" cy="18" r="5" fill="#c9a84c" />
       </svg>
-      <span className="text-xl font-700 tracking-[0.18em]">OVO</span>
+      <span className="text-xl font-700 tracking-[0.18em]">Yolkd</span>
     </span>
   );
 }

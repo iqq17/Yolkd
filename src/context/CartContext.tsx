@@ -35,8 +35,8 @@ type CartContextValue = {
 
 const CartContext = createContext<CartContextValue | null>(null);
 
-const STORAGE_KEY = "ovo-cart";
-const PROMO_KEY = "ovo-promo";
+const STORAGE_KEY = "yolkd-cart";
+const PROMO_KEY = "yolkd-promo";
 const PROMO_RATE = 0.1;
 const VALID_PROMO = "WELCOME10";
 
