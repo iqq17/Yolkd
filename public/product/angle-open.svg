@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="OVO One with lid lifted">
+  <defs>
+    <radialGradient id="obg" cx="50%" cy="40%" r="75%">
+      <stop offset="0%" stop-color="#f3efe7"/><stop offset="100%" stop-color="#e4ddd0"/>
+    </radialGradient>
+    <linearGradient id="obody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a3a3a"/><stop offset="55%" stop-color="#222"/><stop offset="100%" stop-color="#121212"/>
+    </linearGradient>
+    <radialGradient id="oegg" cx="38%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#fffdf7"/><stop offset="100%" stop-color="#ece2cf"/>
+    </radialGradient>
+    <linearGradient id="olid" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.6"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#obg)"/>
+  <ellipse cx="400" cy="624" rx="236" ry="42" fill="#000" opacity="0.10"/>
+  <!-- lifted lid top-right -->
+  <g transform="translate(118 -78) rotate(14 560 220)">
+    <path d="M436 300 C 436 188, 684 188, 684 300 Z" fill="url(#olid)" stroke="#fff" stroke-opacity="0.5" stroke-width="2"/>
+    <circle cx="560" cy="196" r="16" fill="#c9a84c"/>
+  </g>
+  <!-- base with exposed tray -->
+  <path d="M214 360 H586 a26 26 0 0 1 26 26 v150 a86 86 0 0 1 -86 86 H274 a86 86 0 0 1 -86 -86 V386 a26 26 0 0 1 26 -26 Z" fill="url(#obody)"/>
+  <ellipse cx="400" cy="362" rx="186" ry="40" fill="#0c0c0c"/>
+  <ellipse cx="400" cy="356" rx="178" ry="34" fill="#2a2a2a"/>
+  <!-- eggs in tray -->
+  <g>
+    <ellipse cx="320" cy="352" rx="30" ry="22" fill="url(#oegg)"/>
+    <ellipse cx="400" cy="346" rx="32" ry="24" fill="url(#oegg)"/>
+    <ellipse cx="480" cy="352" rx="30" ry="22" fill="url(#oegg)"/>
+    <ellipse cx="360" cy="372" rx="30" ry="22" fill="url(#oegg)"/>
+    <ellipse cx="440" cy="372" rx="30" ry="22" fill="url(#oegg)"/>
+  </g>
+  <rect x="214" y="392" width="372" height="14" fill="#c9a84c" opacity="0.85"/>
+  <circle cx="400" cy="504" r="54" fill="#3a3a3a" stroke="#c9a84c" stroke-width="3"/>
+  <rect x="396" y="462" width="8" height="20" rx="4" fill="#c9a84c"/>
+</svg>
